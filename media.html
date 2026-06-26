@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Queries Assignment</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:lightblue;
+padding:20px;
+}
+
+section{
+background:white;
+padding:20px;
+margin-bottom:30px;
+border-radius:8px;
+box-shadow:0 0 5px gray;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+h1{
+font-size:48px;
+}
+
+p{
+width:70%;
+line-height:1.5;
+margin-top:10px;
+}
+
+.box-container{
+display:flex;
+gap:20px;
+}
+
+.box{
+flex:1;
+background:steelblue;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+img{
+max-width:100%;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#333;
+color:white;
+padding:15px;
+}
+
+.menu{
+display:flex;
+gap:20px;
+}
+
+.menu-btn{
+display:none;
+background:orange;
+padding:10px;
+color:white;
+}
+
+.logo{
+font-size:40px;
+font-weight:bold;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#ddd;
+padding:20px;
+}
+
+.cards,
+.gallery,
+.pricing,
+.footer,
+.courses,
+.faculty,
+.testimonials{
+display:grid;
+gap:20px;
+}
+
+.cards{
+grid-template-columns:repeat(4,1fr);
+}
+
+.gallery{
+grid-template-columns:repeat(5,1fr);
+}
+
+.gallery img{
+width:100%;
+height:120px;
+object-fit:cover;
+}
+
+.dashboard{
+display:flex;
+gap:20px;
+}
+
+.sidebar{
+width:200px;
+background:#ddd;
+padding:20px;
+}
+
+.main{
+flex:1;
+background:#eee;
+padding:20px;
+}
+
+.pricing{
+grid-template-columns:repeat(3,1fr);
+}
+
+.plan,
+.card{
+background:#ddd;
+padding:20px;
+text-align:center;
+}
+
+button{
+width:200px;
+height:60px;
+}
+
+.login{
+width:400px;
+margin:auto;
+border:1px solid gray;
+padding:20px;
+}
+
+.login input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+.footer{
+grid-template-columns:repeat(4,1fr);
+}
+
+.profile{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+.profile img{
+width:180px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+border:1px solid black;
+padding:10px;
+text-align:center;
+}
+
+
+
+.website header,
+.website nav,
+.hero,
+.about,
+.contact,
+.site-footer{
+background:#ddd;
+padding:20px;
+margin-bottom:10px;
+text-align:center;
+}
+
+.courses,
+.faculty,
+.testimonials{
+grid-template-columns:repeat(3,1fr);
+}
+
+.course,
+.teacher,
+.review{
+background:#eee;
+padding:20px;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.contact input,
+.contact textarea{
+padding:10px;
+}
+
+
+
+@media(max-width:992px){
+
+body{
+background:lightgreen;
+}
+
+h1{
+font-size:36px;
+}
+
+p{
+width:90%;
+}
+
+.logo{
+font-size:30px;
+}
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+.gallery{
+grid-template-columns:repeat(3,1fr);
+}
+
+.pricing{
+grid-template-columns:repeat(2,1fr);
+}
+
+.footer{
+grid-template-columns:repeat(2,1fr);
+}
+
+.login{
+width:300px;
+}
+
+.courses,
+.faculty,
+.testimonials{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+@media(max-width:768px){
+
+body{
+background:lightgray;
+}
+
+h1{
+font-size:24px;
+}
+
+p{
+width:100%;
+font-size:18px;
+line-height:2;
+}
+
+.box-container{
+flex-direction:column;
+}
+
+.hide-mobile{
+display:none;
+}
+
+.navbar{
+flex-direction:column;
+}
+
+.menu{
+flex-direction:column;
+}
+
+.menu-hide{
+display:none;
+}
+
+.menu-btn{
+display:block;
+margin-top:10px;
+}
+
+.logo{
+font-size:22px;
+}
+
+.header{
+flex-direction:column;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+}
+
+.dashboard{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+}
+
+.pricing{
+grid-template-columns:1fr;
+}
+
+button{
+width:100%;
+height:50px;
+}
+
+.login{
+width:95%;
+}
+
+.footer{
+grid-template-columns:1fr;
+}
+
+.profile{
+flex-direction:column;
+text-align:center;
+}
+
+table,
+thead,
+tbody,
+th,
+td,
+tr{
+display:block;
+}
+
+thead{
+display:none;
+}
+
+tr{
+margin-bottom:15px;
+border:1px solid gray;
+padding:10px;
+}
+
+td{
+border:none;
+text-align:left;
+}
+
+.courses,
+.faculty,
+.testimonials{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section>
+<h2>Task 1,2,3</h2>
+<h1>Responsive Heading</h1>
+<p>This paragraph changes width according to screen size.</p>
+</section>
+
+<section>
+<h2>Task 4</h2>
+<div class="box-container">
+<div class="box">Box 1</div>
+<div class="box">Box 2</div>
+<div class="box">Box 3</div>
+</div>
+</section>
+
+<section>
+<h2>Task 5</h2>
+<img class="hide-mobile" src="https://via.placeholder.com/500x200" alt="Sample Image">
+</section>
+
+<section>
+<h2>Task 6 & 7</h2>
+<div class="navbar">
+<div class="logo">LOGO</div>
+<div class="menu menu-hide">
+<div>Home</div>
+<div>About</div>
+<div>Courses</div>
+<div>Contact</div>
+</div>
+<div class="menu-btn">Menu</div>
+</div>
+</section>
+
+<section>
+<h2>Task 8 & 9</h2>
+<div class="header">
+<div class="logo">College Logo</div>
+<div>Navigation Links</div>
+</div>
+</section>
+
+<section>
+<h2>Task 10</h2>
+<div class="cards">
+<div class="card">Card 1</div>
+<div class="card">Card 2</div>
+<div class="card">Card 3</div>
+<div class="card">Card 4</div>
+</div>
+</section>
+
+<section>
+<h2>Task 11</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+<img src="https://via.placeholder.com/150">
+</div>
+</section>
+
+<section>
+<h2>Task 12</h2>
+<div class="dashboard">
+<div class="sidebar">Sidebar</div>
+<div class="main">Main Content</div>
+</div>
+</section>
+
+<section>
+<h2>Task 13</h2>
+<div class="pricing">
+<div class="plan">Basic</div>
+<div class="plan">Standard</div>
+<div class="plan">Premium</div>
+</div>
+</section>
+
+<section>
+<h2>Task 14</h2>
+<h1>Responsive Typography</h1>
+<p>Heading and paragraph sizes change on different devices.</p>
+</section>
+
+<section>
+<h2>Task 15</h2>
+<button>Responsive Button</button>
+</section>
+
+<section>
+<h2>Task 16</h2>
+<div class="login">
+<h3>Login</h3>
+<input type="text" placeholder="Username">
+<input type="password" placeholder="Password">
+<button>Login</button>
+</div>
+</section>
+
+<section>
+<h2>Task 17</h2>
+<div class="footer">
+<div class="card">Footer 1</div>
+<div class="card">Footer 2</div>
+<div class="card">Footer 3</div>
+<div class="card">Footer 4</div>
+</div>
+</section>
+
+<section>
+<h2>Task 18</h2>
+<div class="profile">
+<img src="https://via.placeholder.com/180">
+<div>
+<h3>John Doe</h3>
+<p>Python Full Stack Developer</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Task 19</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Department</th>
+<th>Marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>John</td>
+<td>CSE</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Mary</td>
+<td>ECE</td>
+<td>88</td>
+</tr>
+<tr>
+<td>David</td>
+<td>IT</td>
+<td>92</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="website">
+<h2>Task 20 - Responsive College Website Homepage</h2>
+
+<header>
+<h1>ABC College</h1>
+</header>
+
+<nav>
+Home | About | Courses | Faculty | Contact
+</nav>
+
+<div class="hero">
+<h2>Hero Banner</h2>
+</div>
+
+<div class="about">
+<h2>About College</h2>
+<p>Welcome to our college website.</p>
+</div>
+
+<h2>Courses</h2>
+<div class="courses">
+<div class="course">Python</div>
+<div class="course">Java</div>
+<div class="course">Web Development</div>
+</div>
+
+<h2>Faculty</h2>
+<div class="faculty">
+<div class="teacher">Faculty 1</div>
+<div class="teacher">Faculty 2</div>
+<div class="teacher">Faculty 3</div>
+</div>
+
+<h2>Student Testimonials</h2>
+<div class="testimonials">
+<div class="review">Excellent College</div>
+<div class="review">Great Faculty</div>
+<div class="review">Best Learning</div>
+</div>
+
+<div class="contact">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button>Submit</button>
+</form>
+</div>
+
+<div class="site-footer">
+Footer
+</div>
+
+</section>
+
+</body>
+</html>
